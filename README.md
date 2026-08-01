@@ -19,7 +19,7 @@ I connected Power BI directly to the MySQL database holding the company's sales 
 
 # 2. Data Modeling
 
-The dataset followed a star schema — one central fact table (transactions) connected to four dimension tables:
+The dataset followed a star schema one central fact table (transactions) connected to four dimension tables:
 
 1. Customers linked via customer code
 2. Products linked via product code
@@ -32,15 +32,15 @@ I built these relationships in Power BI's Model view, making sure each was a cle
 
 While exploring the data, I found a few issues that needed fixing before the numbers could be trusted:
 
-Two cities (New York and Paris) had no real transaction activity — since the business only operates in India, I filtered these out.
+Two cities (New York and Paris) had no real transaction activity since the business only operates in India, I filtered these out.
 A small number of transactions were recorded in USD instead of INR. I created a normalized revenue column so all values were consistent in INR.
 
 # 4. Building Measures with DAX
 
 I created core measures to power the dashboard:
 
-1. Total Revenue — sum of transaction revenue
-2. Sales Quantity — sum of units sold
+1. Total Revenue: sum of transaction revenue
+2. Sales Quantity: sum of units sold
 
 These measures automatically recalculate based on whatever filters (year, customer, market) are applied on the report page.
 
@@ -55,7 +55,7 @@ A year slicer, so the sales director can click a specific year and instantly see
 
 # Outcome
 
-The result was a self-service dashboard that replaced manual reporting. Instead of waiting on regional managers for verbal updates, the sales director could open the dashboard, click on a year or customer, and immediately see accurate revenue and sales quantity figures — cutting down the time spent gathering data and giving him a reliable basis for decisions.
+The result was a self-service dashboard that replaced manual reporting. Instead of waiting on regional managers for verbal updates, the sales director could open the dashboard, click on a year or customer, and immediately see accurate revenue and sales quantity figures cutting down the time spent gathering data and giving him a reliable basis for decisions.
 
 # Tools Used
 
@@ -63,4 +63,4 @@ Power BI · MySQL · DAX · Power Query · Data Modeling (Star Schema)
 
 # What I Learned
 
-This project gave me hands-on experience with the full analytics workflow — from connecting to a live database, to cleaning and modeling data correctly, to writing DAX measures, to designing a dashboard that's actually usable by a non-technical stakeholder. It also reinforced why data modeling is the foundation of any Power BI project: get the relationships wrong, and every visual downstream becomes unreliable.
+This project gave me hands-on experience with the full analytics workflow from connecting to a live database, to cleaning and modeling data correctly, to writing DAX measures, to designing a dashboard that's actually usable by a non technical stakeholder. It also reinforced why data modeling is the foundation of any Power BI project: get the relationships wrong, and every visual downstream becomes unreliable.
