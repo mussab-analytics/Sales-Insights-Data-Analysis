@@ -21,10 +21,10 @@ I connected Power BI directly to the MySQL database holding the company's sales 
 
 The dataset followed a star schema — one central fact table (transactions) connected to four dimension tables:
 
-# Customers linked via customer code
-# Products linked via product code
-# Markets linked via market code
-# Date linked via transaction date
+1. Customers linked via customer code
+2. Products linked via product code
+3. Markets linked via market code
+4. Date linked via transaction date
 
 I built these relationships in Power BI's Model view, making sure each was a clean one-to-many relationship so filters would flow correctly from the dimension tables into the fact table.
 
@@ -39,8 +39,8 @@ A small number of transactions were recorded in USD instead of INR. I created a 
 
 I created core measures to power the dashboard:
 
-# Total Revenue — sum of transaction revenue
-# Sales Quantity — sum of units sold
+1. Total Revenue — sum of transaction revenue
+2. Sales Quantity — sum of units sold
 
 These measures automatically recalculate based on whatever filters (year, customer, market) are applied on the report page.
 
